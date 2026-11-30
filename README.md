@@ -5,7 +5,7 @@
  
 Install the GitHub App, open a PR, and get a structured review posted as a comment, grounded in the diff *and* the rest of your codebase.
  
-[Live Demo](https://gatekeeper-icdr.vercel.app) ·
+[Live Demo](gatekeeper.akhilt.tech) ·
 ---
  
 ## What is Gatekeeper?
